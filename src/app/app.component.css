@@ -1,0 +1,358 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+
+    background:rgba(33,37,41,.95);
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.hero p{
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.hero .btn{
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+
+.about{
+    background: #ffffff;
+    padding: 100px 0;
+}
+
+.about img{
+    transition:.4s;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.2);
+    transition: .4s;
+}
+
+.about img:hover{
+    transform: scale(1.05);
+}
+
+.about h2{
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* ===========================
+   SERVICES SECTION
+=========================== */
+
+.services{
+    background: #f8f9fa;
+    padding: 100px 0;
+}
+
+.services h2{
+    font-size: 2.8rem;
+    font-weight: bold;
+}
+
+.services p{
+    color: #666;
+}
+
+.service-card{
+    border: none;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.service-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+.service-card h1{
+    font-size: 60px;
+}
+
+.service-card h3{
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.service-card p{
+    color: #555;
+}
+
+.service-card .btn{
+    margin-top: 20px;
+}
+/* ===========================
+   PORTFOLIO
+=========================== */
+
+.portfolio{
+    background:#ffffff;
+    padding:100px 0;
+}
+
+.portfolio-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.portfolio-card{
+    transition: all .4s ease;
+}
+
+.portfolio-card:hover{
+    transform: translateY(-12px) scale(1.03);
+    box-shadow:0 25px 45px rgba(0,0,0,.2);
+}
+
+.portfolio-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.portfolio-card .card-body{
+    padding:25px;
+}
+
+.portfolio-card h4{
+    font-weight:bold;
+}
+
+.portfolio-card .btn{
+    margin-top:15px;
+}
+/* ===========================
+   TESTIMONIALS
+=========================== */
+
+.testimonials{
+    background:#f8f9fa;
+    padding:100px 0;
+}
+
+.testimonial-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.testimonial-card{
+    transition: all .4s ease;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 25px 45px rgba(0,0,0,.2);
+}
+
+.testimonial-card img{
+    border:5px solid #0d6efd;
+}
+
+.testimonial-card h4{
+    margin-top:15px;
+    font-weight:bold;
+}
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact{
+    background:#ffffff;
+    padding:100px 0;
+}
+
+.contact h3{
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:18px;
+}
+
+.contact .form-control{
+    padding:14px;
+    border-radius:10px;
+}
+
+.contact button{
+    padding:12px 35px;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#212529;
+    color:white;
+    padding:50px 0;
+}
+
+.footer hr{
+    background:white;
+}
+
+.footer p{
+    margin:10px 0;
+}
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Prevent fixed navbar from hiding sections */
+
+section {
+    scroll-margin-top: 80px;
+}
+/* Scroll to Top Button */
+
+.scroll-top{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#0d6efd;
+    color:white;
+
+    font-size:24px;
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+    transition:.3s;
+}
+
+.scroll-top:hover{
+    transform:scale(1.1);
+    background:#084298;
+}
+/* ===========================
+   KEY METRICS
+=========================== */
+
+.metrics{
+    background: linear-gradient(135deg,#0d6efd,#6610f2);
+    padding:80px 0;
+}
+
+.metric-box{
+    background:#fff;
+    border-radius:20px;
+    padding:30px 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.metric-box:hover{
+    transform:translateY(-10px);
+}
+
+.metric-box h2{
+    font-size:3rem;
+    font-weight:bold;
+    color:#0d6efd;
+}
+
+.metric-box p{
+    font-size:1.2rem;
+    font-weight:600;
+    margin-top:10px;
+}
+/* ===========================
+   TEAM
+=========================== */
+
+.team{
+    background:#ffffff;
+    padding:100px 0;
+}
+
+.team-card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+.team-card img{
+    border:5px solid #0d6efd;
+    object-fit:cover;
+}
+
+.team-card h3{
+    font-weight:bold;
+}
+
+.team-card h5{
+    margin-bottom:15px;
+}

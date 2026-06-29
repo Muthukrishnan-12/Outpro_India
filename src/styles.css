@@ -1,1 +1,88 @@
-/* You can add global styles to this file, and also import other style files */
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+    padding: 120px 0;
+    text-align: center;
+}
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+} 
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width:992px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.about{
+    text-align:center;
+}
+
+.about img{
+    margin-bottom:30px;
+}
+
+}
+
+@media (max-width:768px){
+
+.hero{
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:2.3rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+.service-card,
+.portfolio-card,
+.testimonial-card{
+    margin-bottom:25px;
+}
+
+.footer{
+    text-align:center;
+}
+
+}
+
+@media (max-width:576px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero .btn{
+    width:100%;
+}
+
+.contact button{
+    width:100%;
+}
+
+}
